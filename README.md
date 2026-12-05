@@ -1,6 +1,6 @@
 # Qwen4 35B Strata Kits for Windows
 
-Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose **IQ4_XS Loop** for three-pass reasoning or **Q5_K_XL** for a higher-precision quantization in standard mode. Both kits can serve ShaetherLm or another OpenAI-compatible client on the same PC.
+Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose **IQ4_XS Loop** for three-pass reasoning or **Q5_K_XL** for a higher-precision quantization in standard mode. Both kits include a startup settings launcher and can serve Strata Chat, ShaetherLm, or another OpenAI-compatible client on the same PC.
 
 ## Download
 
@@ -13,7 +13,7 @@ Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose *
 
 1. On 64-bit Windows, use an NVIDIA driver compatible with CUDA 13. Extract the ZIP to a writable folder on your SSD.
 2. Run **INSTALL.cmd**. The installer downloads Strata and the model files, verifies their SHA-256 checksums, and writes the server profile. If the transfer is interrupted, run it again in the same folder. If you already have both original GGUF shards for your chosen quantization, run the installer with `-GGUFDirectory` and the path to those files.
-3. Run **START.cmd** and wait for Strata to report that it is ready. In ShaetherLm, choose **Settings → Connection → Compatible API**. In another client, configure its OpenAI-compatible API connection using the same values.
+3. Run **`START-OPTIONS.cmd`** to choose your settings before launch, or **`START.cmd`** to use the kit's original profile. When Strata reports that it is ready, open the Strata Chat address shown in the console. To connect from ShaetherLm, choose **Settings → Connection → Compatible API** and use the values below. Any other OpenAI-compatible client on the same PC can use the same values.
 
 | Kit | Local API base URL | Model ID |
 | --- | --- | --- |
@@ -21,6 +21,14 @@ Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose *
 | Q5_K_XL | `http://127.0.0.1:8186/v1` | `qwen4-35b-a3b-ud-q5_k_xl` |
 
 If you prefer ShaetherLm to manage the server, choose **Settings → Connection → Strata**, then select the extracted kit folder and its generated profile, `qwen4-iq4-xs-loop.json` or `qwen4-q5.json`. Use one start method per server. [ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm)
+
+### Manual startup settings
+
+**`START-OPTIONS.cmd`** lets you set the context window, default response budget, thinking budget, RAM and VRAM reserves, and drafting mode. On **IQ4_XS Loop**, choose **1 pass** for standard inference or **2 or 3 passes** for Loop. **Q5_K_XL** runs in standard mode.
+
+**Keep requested response budget** is checked by default. If the full requested reply budget no longer fits in the context window, Strata reports the limit. Clear the checkbox to let Strata shorten the budget to the remaining space.
+
+To use the launcher's response budget in **Strata Chat**, set a positive budget in the launcher and leave **Max tokens** blank in the chat. The response budget includes both reasoning and the final reply. A **thinking budget of 0** leaves reasoning without a separate cap. Choose the reasoning effort in Strata Chat.
 
 ## Tested configuration
 
