@@ -4,6 +4,8 @@ Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose *
 
 Both kits were tested on a **GeForce RTX 5070 Ti with 16 GB of VRAM, 32 GB of system RAM, and an SSD**, with a **119K context window (121,856 tokens)**.
 
+The kits install [Strata Terminal 0.2.28 (Control 0.1.75.0)](https://github.com/Niko1221/Strata/releases/tag/v0.2.28) and use the Windows CUDA engine 0.1.74.
+
 ## Download
 
 | Windows kit | Inference mode | Model download | Free SSD space for setup | Files |
