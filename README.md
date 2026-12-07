@@ -2,6 +2,16 @@
 
 Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose **IQ4_XS Loop** for three-pass reasoning or **Q5_K_XL** for a higher-precision quantization in standard mode. Both kits include a startup settings launcher and can serve Strata Chat, ShaetherLm, or another OpenAI-compatible client on the same PC.
 
+<table>
+<tr>
+<td valign="middle">
+<p><strong><a href="https://github.com/sebast242-creator/ShaetherLm">ShaetherLm for Windows</a></strong> is a free desktop workspace for running local models, working with project files, and resuming saved sessions.</p>
+<p><strong><a href="https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.1/ShaetherLm.1.4.1.exe">Download the portable EXE</a></strong> · <a href="https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.4.1">Release notes and downloads</a></p>
+</td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/moodpulse%20vision.png" width="125" alt="ShaetherLm Mood Pulse Vision portrait"></td>
+</tr>
+</table>
+
 Both kits were tested on a **GeForce RTX 5070 Ti with 16 GB of VRAM, 32 GB of system RAM, and an SSD**, with a **119K context window (121,856 tokens)**.
 
 The kits install [Strata Terminal 0.2.28 (Control 0.1.75.0)](https://github.com/Niko1221/Strata/releases/tag/v0.2.28) and use the Windows CUDA engine 0.1.74.
@@ -10,8 +20,8 @@ The kits install [Strata Terminal 0.2.28 (Control 0.1.75.0)](https://github.com/
 
 | Windows kit | Inference mode | Model download | Free SSD space for setup | Files |
 | --- | --- | ---: | ---: | --- |
-| **UD-IQ4_XS Loop** | 3 passes with reasoning enabled; 1 pass with reasoning off | ~32 GB | ~60 GB | [Download ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256) |
-| **UD-Q5_K_XL** | Standard mode | ~43.2 GB | ~80 GB | [Download ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256) |
+| **UD-IQ4_XS Loop** | 3 passes with reasoning enabled; 1 pass with reasoning off | ~32 GB | ~60 GB | [Download ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.1/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.1/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256) |
+| **UD-Q5_K_XL** | Standard mode | ~43.2 GB | ~80 GB | [Download ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.1/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.1/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256) |
 
 ## Install the kit
 
@@ -31,7 +41,9 @@ The kits install [Strata Terminal 0.2.28 (Control 0.1.75.0)](https://github.com/
 
 ### A. Start inside ShaetherLm
 
-In **Settings → Connection → Strata**, select the installed kit folder and its profile, `qwen4-iq4-xs-loop.json` or `qwen4-q5.json`, then click **Start Strata**. Set the context and response limit in ShaetherLm’s **Model** tab. [ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm)
+**Need the app?** [Download ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.4.1#download-shaetherlm-for-windows).
+
+In **Settings → Connection → Strata**, select the installed kit folder and its profile, `qwen4-iq4-xs-loop.json` or `qwen4-q5.json`, then click **Start Strata**. Set the context and response limit in ShaetherLm’s **Model** tab.
 
 ### B. Start from the kit
 
