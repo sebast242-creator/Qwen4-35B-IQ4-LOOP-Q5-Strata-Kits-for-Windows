@@ -5,10 +5,10 @@ Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose *
 <table>
 <tr>
 <td valign="middle">
-<p><strong><a href="https://github.com/sebast242-creator/ShaetherLm">ShaetherLm for Windows</a></strong> is a free desktop workspace for running local models, working with project files, and resuming saved sessions.</p>
+<p><strong><a href="https://github.com/sebast242-creator/ShaetherLm">ShaetherLm for Windows</a></strong> is a free desktop workspace for local AI.</p>
 <p><strong><a href="https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.1/ShaetherLm.1.4.1.exe">Download the portable EXE</a></strong> · <a href="https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.4.1">Release notes and downloads</a></p>
 </td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/moodpulse%20vision.png" width="125" alt="ShaetherLm Mood Pulse Vision portrait"></td>
+<td width="145" align="center" valign="middle"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/moodpulse%20vision.png" width="125" alt="ShaetherLm Mood Pulse Vision portrait"></td>
 </tr>
 </table>
 
