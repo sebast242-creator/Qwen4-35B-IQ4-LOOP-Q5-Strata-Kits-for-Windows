@@ -1,4 +1,4 @@
-# Qwen4 35B Strata Kits for Windows
+# KITS Qwen4 35B Strata Kits for Windows
 
 Run **Qwen4-35B-A3B** locally on Windows with Strata and an NVIDIA GPU. Choose **IQ4_XS Loop** for three-pass reasoning or **Q5_K_XL** for a higher-precision quantization in standard mode. Both kits include a startup settings launcher and can serve Strata Chat, ShaetherLm, or another OpenAI-compatible client on the same PC.
 
